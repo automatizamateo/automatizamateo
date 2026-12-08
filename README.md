@@ -1,25 +1,34 @@
 🇪🇸 [Leer en español](./README.es.md)
 
-### I build automation and AI systems that remove manual work from real businesses.
+### I build AI agents and automations, and I learn fast by shipping.
 
-n8n workflows, AI agents, and the integrations that connect them to the tools a company already uses: Google Workspace, CRMs, invoicing, e-commerce platforms. I work independently with small and mid-sized businesses, plug into existing teams for larger builds, and take on early automation infrastructure for startups. I'm not attached to one sector: if a business has a real manual process and room for AI or automation to remove friction, the specific vertical or stack doesn't matter to me.
+Student based in Madrid, currently combining my studies with work and an internship. Before that, I spent time designing and deploying automation and AI systems for real businesses: n8n workflows, LLM-based agents, and the integrations that connect them to Google Workspace, CRMs, invoicing and e-commerce tools. That hands-on experience is my foundation, and now I'm going deeper into the technical side of AI.
+
+**What I'm focused on now**
+
+- Strengthening my AI engineering fundamentals: LLMs, agents, RAG, evaluation
+- Building one public project per quarter, with a working demo
+- Working toward the Claude Certified Architect certification and a cloud certification (AWS / Azure)
+
+**Featured projects**
+
+- **[close-the-books](https://github.com/automatizamateo/close-the-books)** → Bank reconciliation cascade with anti-overfitting tooling, built for the Talky x Anthropic *Close the Books* hackathon (Nov 2026). Python.
+- **[Speaking-Tests-Simulator](https://github.com/automatizamateo/Speaking-Tests-Simulator)** → Free speaking exam simulators (LanguageCert C1, Cambridge B2 First) for ChatGPT: voice examiner, transcription and detailed feedback.
+- **Academic work** → Bachelor's thesis on sentiment analysis and a computational topology project, both in Python.
 
 **Stack**
 
-- **Automation & workflows** → n8n, Python...
-- **AI & agents** → Claude, Gemini, LLM-based agents, MCP...
-- **Data & backend** → Supabase, Sheets, Django...
-- **Business tools & integrations** → Holded, Brevo, Google Workspace, Shopify...
-- **Infrastructure** → Hostinger, Docker, Kubernetes...
+- **AI & agents** → Claude, Gemini, LLM-based agents, MCP
+- **Automation & workflows** → n8n, Python
+- **Data & backend** → Supabase, Django, Google Sheets
+- **Integrations** → Google Workspace, Holded, Brevo, Shopify
+- **Infrastructure** → Docker, Kubernetes, VPS deployments
 
-**How I work**
+**Open to**
 
-- Solo, end-to-end, for small and mid-sized companies. I own the system from process mapping to deployment.
-- Embedded in a team for larger builds, as the automation/AI specialist.
-- Early-stage infrastructure for startups, when speed matters more than scale.
+Part-time technical roles in AI or automation, and summer or extracurricular programs in AI engineering.
 
-**Talk to me**
+**Get in touch**
 
 - [LinkedIn](https://www.linkedin.com/in/mateo-lara-reguera-7b2170319/)
 - [automatiza.mateo@gmail.com](mailto:automatiza.mateo@gmail.com)
-- [Book a call](https://cal.com/mateo-lara-reguera/llamada-de-descubrimiento)
