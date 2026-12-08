@@ -26,7 +26,7 @@ Estudiante en Madrid, ahora mismo compaginando los estudios con trabajo y práct
 
 **Abierto a**
 
-Puestos técnicos part-time en IA o automatización, y programas de verano o extracurriculares de ingeniería de IA.
+Puestos técnicos en IA o automatización, y futuras ofertas de ingeniería de IA. Todo con potencial de acercarse al cliente con roles como Sales Engineer.
 
 **Contacto**
 
