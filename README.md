@@ -20,7 +20,7 @@ Student based in Madrid, currently combining my studies with work and an interns
 
 **Open to**
 
-Technical roles in AI or automation, and future AI engineering opportunities, ideally with a path toward customer-facing roles such as Sales Engineer.
+Technical roles in AI or automation, and future AI engineering opportunities, ideally with a path toward customer-facing roles such as Sales Engineer or FDE.
 
 **Get in touch**
 
