@@ -10,12 +10,6 @@ Student based in Madrid, currently combining my studies with work and an interns
 - Building one public project per quarter, with a working demo
 - Working toward the Claude Certified Architect certification and a cloud certification (AWS / Azure)
 
-**Featured projects**
-
-- **[close-the-books](https://github.com/automatizamateo/close-the-books)** → Bank reconciliation cascade with anti-overfitting tooling, built for the Talky x Anthropic *Close the Books* hackathon (Nov 2026). Python.
-- **[Speaking-Tests-Simulator](https://github.com/automatizamateo/Speaking-Tests-Simulator)** → Free speaking exam simulators (LanguageCert C1, Cambridge B2 First) for ChatGPT: voice examiner, transcription and detailed feedback.
-- **Academic work** → Bachelor's thesis on sentiment analysis and a computational topology project, both in Python.
-
 **Stack**
 
 - **AI & agents** → Claude, Gemini, LLM-based agents, MCP
