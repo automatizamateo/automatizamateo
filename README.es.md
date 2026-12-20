@@ -20,7 +20,7 @@ Estudiante en Madrid, ahora mismo compaginando los estudios con trabajo y práct
 
 **Abierto a**
 
-Puestos técnicos en IA o automatización, y futuras ofertas de ingeniería de IA. Todo con potencial de acercarse al cliente con roles como Sales Engineer.
+Puestos técnicos en IA o automatización, y futuras ofertas de ingeniería de IA. Todo con potencial de acercarse al cliente con roles como Sales Engineer o FDE.
 
 **Contacto**
 
