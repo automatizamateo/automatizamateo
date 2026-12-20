@@ -10,12 +10,6 @@ Estudiante en Madrid, ahora mismo compaginando los estudios con trabajo y práct
 - Construyendo un proyecto público cada trimestre, con demo funcional
 - Preparando la certificación Claude Certified Architect y una certificación cloud (AWS / Azure)
 
-**Proyectos destacados**
-
-- **[close-the-books](https://github.com/automatizamateo/close-the-books)** → Cascada de conciliación bancaria con herramientas anti-overfitting, para el hackathon *Close the Books* de Talky x Anthropic (nov 2026). Python.
-- **[Speaking-Tests-Simulator](https://github.com/automatizamateo/Speaking-Tests-Simulator)** → Simuladores gratuitos del examen de Speaking (LanguageCert C1, Cambridge B2 First) para ChatGPT: examinador por voz, transcripción y feedback detallado.
-- **Trabajo académico** → TFG de análisis de sentimiento y un proyecto de topología computacional, ambos en Python.
-
 **Stack**
 
 - **IA y agentes** → Claude, Gemini, agentes basados en LLM, MCP
